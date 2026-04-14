@@ -1,0 +1,5 @@
+2026-04-14 15:26:02 - ERROR: A connection was successfully established with the server, but then an error occurred during the login process. (provider: SSL Provider, error: 0 - The certificate chain was issued by an authority that is not trusted.): D:\project\c# oops\oops\XMLToDataBase\XMLToDataBase\Input\Input\sample.xml
+2026-04-14 15:54:13 - SUCCESS: D:\project\c# oops\oops\XMLToDataBase\XMLToDataBase\Input\Input\sample.xml
+2026-04-14 15:57:58 - SUCCESS: D:\project\c# oops\oops\XMLToDataBase\XMLToDataBase\Input\Input\sample.xml
+2026-04-14 16:08:23 - SUCCESS: D:\project\c# oops\oops\XMLToDataBase\XMLToDataBase\Input\Input\testng.xml
+2026-04-14 16:15:42 - ERROR: Invalid XML: Root must be <catalog>: D:\project\c# oops\oops\XMLToDataBase\XMLToDataBase\Input\Input\testng.xml
